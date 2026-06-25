@@ -1,0 +1,416 @@
+[
+  {
+    "month": "2024-06-01",
+    "cohort": "matched uncovered controls",
+    "post": false,
+    "weighted_crashes": 0.04460784313725491
+  },
+  {
+    "month": "2024-06-01",
+    "cohort": "in-window camera corridors",
+    "post": false,
+    "weighted_crashes": 0.3215686274509804
+  },
+  {
+    "month": "2024-07-01",
+    "cohort": "matched uncovered controls",
+    "post": false,
+    "weighted_crashes": 0.5676470588235294
+  },
+  {
+    "month": "2024-07-01",
+    "cohort": "in-window camera corridors",
+    "post": false,
+    "weighted_crashes": 0.818
+  },
+  {
+    "month": "2024-07-01",
+    "cohort": "in-window camera corridors",
+    "post": true,
+    "weighted_crashes": 0.2
+  },
+  {
+    "month": "2024-08-01",
+    "cohort": "matched uncovered controls",
+    "post": false,
+    "weighted_crashes": 0.3735294117647059
+  },
+  {
+    "month": "2024-08-01",
+    "cohort": "in-window camera corridors",
+    "post": false,
+    "weighted_crashes": 0.802
+  },
+  {
+    "month": "2024-08-01",
+    "cohort": "in-window camera corridors",
+    "post": true,
+    "weighted_crashes": 1.0
+  },
+  {
+    "month": "2024-09-01",
+    "cohort": "matched uncovered controls",
+    "post": false,
+    "weighted_crashes": 0.5549019607843138
+  },
+  {
+    "month": "2024-09-01",
+    "cohort": "in-window camera corridors",
+    "post": false,
+    "weighted_crashes": 1.1440000000000001
+  },
+  {
+    "month": "2024-09-01",
+    "cohort": "in-window camera corridors",
+    "post": true,
+    "weighted_crashes": 0.30000000000000004
+  },
+  {
+    "month": "2024-10-01",
+    "cohort": "matched uncovered controls",
+    "post": false,
+    "weighted_crashes": 0.41421568627450983
+  },
+  {
+    "month": "2024-10-01",
+    "cohort": "in-window camera corridors",
+    "post": false,
+    "weighted_crashes": 0.76
+  },
+  {
+    "month": "2024-10-01",
+    "cohort": "in-window camera corridors",
+    "post": true,
+    "weighted_crashes": 0.0
+  },
+  {
+    "month": "2024-11-01",
+    "cohort": "matched uncovered controls",
+    "post": false,
+    "weighted_crashes": 0.4009803921568627
+  },
+  {
+    "month": "2024-11-01",
+    "cohort": "in-window camera corridors",
+    "post": false,
+    "weighted_crashes": 0.8560000000000001
+  },
+  {
+    "month": "2024-11-01",
+    "cohort": "in-window camera corridors",
+    "post": true,
+    "weighted_crashes": 0.6000000000000001
+  },
+  {
+    "month": "2024-12-01",
+    "cohort": "matched uncovered controls",
+    "post": false,
+    "weighted_crashes": 0.2965686274509804
+  },
+  {
+    "month": "2024-12-01",
+    "cohort": "in-window camera corridors",
+    "post": false,
+    "weighted_crashes": 0.752
+  },
+  {
+    "month": "2024-12-01",
+    "cohort": "in-window camera corridors",
+    "post": true,
+    "weighted_crashes": 0.4
+  },
+  {
+    "month": "2025-01-01",
+    "cohort": "matched uncovered controls",
+    "post": false,
+    "weighted_crashes": 0.4024509803921568
+  },
+  {
+    "month": "2025-01-01",
+    "cohort": "in-window camera corridors",
+    "post": false,
+    "weighted_crashes": 0.7020000000000001
+  },
+  {
+    "month": "2025-01-01",
+    "cohort": "in-window camera corridors",
+    "post": true,
+    "weighted_crashes": 0.5
+  },
+  {
+    "month": "2025-02-01",
+    "cohort": "matched uncovered controls",
+    "post": false,
+    "weighted_crashes": 0.34705882352941175
+  },
+  {
+    "month": "2025-02-01",
+    "cohort": "in-window camera corridors",
+    "post": false,
+    "weighted_crashes": 0.602
+  },
+  {
+    "month": "2025-02-01",
+    "cohort": "in-window camera corridors",
+    "post": true,
+    "weighted_crashes": 1.5
+  },
+  {
+    "month": "2025-03-01",
+    "cohort": "matched uncovered controls",
+    "post": false,
+    "weighted_crashes": 0.3553921568627451
+  },
+  {
+    "month": "2025-03-01",
+    "cohort": "in-window camera corridors",
+    "post": false,
+    "weighted_crashes": 0.684
+  },
+  {
+    "month": "2025-03-01",
+    "cohort": "in-window camera corridors",
+    "post": true,
+    "weighted_crashes": 0.2
+  },
+  {
+    "month": "2025-04-01",
+    "cohort": "matched uncovered controls",
+    "post": false,
+    "weighted_crashes": 0.22941176470588237
+  },
+  {
+    "month": "2025-04-01",
+    "cohort": "in-window camera corridors",
+    "post": false,
+    "weighted_crashes": 0.586
+  },
+  {
+    "month": "2025-04-01",
+    "cohort": "in-window camera corridors",
+    "post": true,
+    "weighted_crashes": 0.2
+  },
+  {
+    "month": "2025-05-01",
+    "cohort": "matched uncovered controls",
+    "post": false,
+    "weighted_crashes": 0.4220588235294118
+  },
+  {
+    "month": "2025-05-01",
+    "cohort": "in-window camera corridors",
+    "post": false,
+    "weighted_crashes": 0.9940000000000001
+  },
+  {
+    "month": "2025-05-01",
+    "cohort": "in-window camera corridors",
+    "post": true,
+    "weighted_crashes": 0.30000000000000004
+  },
+  {
+    "month": "2025-06-01",
+    "cohort": "matched uncovered controls",
+    "post": false,
+    "weighted_crashes": 0.4681372549019608
+  },
+  {
+    "month": "2025-06-01",
+    "cohort": "in-window camera corridors",
+    "post": false,
+    "weighted_crashes": 1.4407407407407407
+  },
+  {
+    "month": "2025-06-01",
+    "cohort": "in-window camera corridors",
+    "post": true,
+    "weighted_crashes": 0.9458333333333333
+  },
+  {
+    "month": "2025-07-01",
+    "cohort": "matched uncovered controls",
+    "post": true,
+    "weighted_crashes": 0.36127450980392156
+  },
+  {
+    "month": "2025-07-01",
+    "cohort": "in-window camera corridors",
+    "post": false,
+    "weighted_crashes": 0.8047619047619047
+  },
+  {
+    "month": "2025-07-01",
+    "cohort": "in-window camera corridors",
+    "post": true,
+    "weighted_crashes": 0.7133333333333333
+  },
+  {
+    "month": "2025-08-01",
+    "cohort": "matched uncovered controls",
+    "post": true,
+    "weighted_crashes": 0.3955882352941177
+  },
+  {
+    "month": "2025-08-01",
+    "cohort": "in-window camera corridors",
+    "post": false,
+    "weighted_crashes": 1.542857142857143
+  },
+  {
+    "month": "2025-08-01",
+    "cohort": "in-window camera corridors",
+    "post": true,
+    "weighted_crashes": 1.008108108108108
+  },
+  {
+    "month": "2025-09-01",
+    "cohort": "matched uncovered controls",
+    "post": true,
+    "weighted_crashes": 0.4455882352941177
+  },
+  {
+    "month": "2025-09-01",
+    "cohort": "in-window camera corridors",
+    "post": false,
+    "weighted_crashes": 0.6125
+  },
+  {
+    "month": "2025-09-01",
+    "cohort": "in-window camera corridors",
+    "post": true,
+    "weighted_crashes": 1.0744186046511628
+  },
+  {
+    "month": "2025-10-01",
+    "cohort": "matched uncovered controls",
+    "post": true,
+    "weighted_crashes": 0.35147058823529415
+  },
+  {
+    "month": "2025-10-01",
+    "cohort": "in-window camera corridors",
+    "post": false,
+    "weighted_crashes": 1.1500000000000001
+  },
+  {
+    "month": "2025-10-01",
+    "cohort": "in-window camera corridors",
+    "post": true,
+    "weighted_crashes": 0.7333333333333333
+  },
+  {
+    "month": "2025-11-01",
+    "cohort": "matched uncovered controls",
+    "post": true,
+    "weighted_crashes": 0.2759803921568627
+  },
+  {
+    "month": "2025-11-01",
+    "cohort": "in-window camera corridors",
+    "post": false,
+    "weighted_crashes": 2.5
+  },
+  {
+    "month": "2025-11-01",
+    "cohort": "in-window camera corridors",
+    "post": true,
+    "weighted_crashes": 0.853061224489796
+  },
+  {
+    "month": "2025-12-01",
+    "cohort": "matched uncovered controls",
+    "post": true,
+    "weighted_crashes": 0.40441176470588236
+  },
+  {
+    "month": "2025-12-01",
+    "cohort": "in-window camera corridors",
+    "post": false,
+    "weighted_crashes": 0.30000000000000004
+  },
+  {
+    "month": "2025-12-01",
+    "cohort": "in-window camera corridors",
+    "post": true,
+    "weighted_crashes": 0.7560000000000001
+  },
+  {
+    "month": "2026-01-01",
+    "cohort": "matched uncovered controls",
+    "post": true,
+    "weighted_crashes": 0.3171568627450981
+  },
+  {
+    "month": "2026-01-01",
+    "cohort": "in-window camera corridors",
+    "post": false,
+    "weighted_crashes": 0.2
+  },
+  {
+    "month": "2026-01-01",
+    "cohort": "in-window camera corridors",
+    "post": true,
+    "weighted_crashes": 0.862
+  },
+  {
+    "month": "2026-02-01",
+    "cohort": "matched uncovered controls",
+    "post": true,
+    "weighted_crashes": 0.20049019607843135
+  },
+  {
+    "month": "2026-02-01",
+    "cohort": "in-window camera corridors",
+    "post": true,
+    "weighted_crashes": 0.9666666666666666
+  },
+  {
+    "month": "2026-03-01",
+    "cohort": "matched uncovered controls",
+    "post": true,
+    "weighted_crashes": 0.32892156862745103
+  },
+  {
+    "month": "2026-03-01",
+    "cohort": "in-window camera corridors",
+    "post": true,
+    "weighted_crashes": 0.6509803921568628
+  },
+  {
+    "month": "2026-04-01",
+    "cohort": "matched uncovered controls",
+    "post": true,
+    "weighted_crashes": 0.36568627450980395
+  },
+  {
+    "month": "2026-04-01",
+    "cohort": "in-window camera corridors",
+    "post": true,
+    "weighted_crashes": 0.7568627450980392
+  },
+  {
+    "month": "2026-05-01",
+    "cohort": "matched uncovered controls",
+    "post": true,
+    "weighted_crashes": 0.3656862745098039
+  },
+  {
+    "month": "2026-05-01",
+    "cohort": "in-window camera corridors",
+    "post": true,
+    "weighted_crashes": 0.9000000000000001
+  },
+  {
+    "month": "2026-06-01",
+    "cohort": "matched uncovered controls",
+    "post": true,
+    "weighted_crashes": 0.20980392156862748
+  },
+  {
+    "month": "2026-06-01",
+    "cohort": "in-window camera corridors",
+    "post": true,
+    "weighted_crashes": 0.8823529411764706
+  }
+]

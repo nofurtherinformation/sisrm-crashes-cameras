@@ -1,0 +1,20 @@
+services:
+  pipeline:
+    build:
+      context: .
+      dockerfile: Dockerfile.pipeline
+    volumes:
+      - ./data:/app/data:ro
+      - ./outputs:/app/outputs
+
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile.web
+    ports:
+      - "8080:80"
+    volumes:
+      - ./outputs:/usr/share/nginx/html/outputs:ro
+    depends_on:
+      pipeline:
+        condition: service_completed_successfully

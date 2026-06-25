@@ -1,0 +1,44 @@
+{
+  "effect": {
+    "method": "poisson_did_noisy_prior_blend",
+    "treated_cameras_used": 51,
+    "in_window_cameras": 51,
+    "always_on_cameras": 161,
+    "control_segments": 204,
+    "reduction_pct": 0.18,
+    "ci_low_pct": 0.06,
+    "ci_high_pct": 0.3,
+    "treated_post_log_rate_ratio": 0.1850662000590032,
+    "treated_post_se": 0.11999906648184985,
+    "placebo_reduction_pct": -0.2710572458218625,
+    "pretrend_treated_time_coef": 0.020822875481716185,
+    "pretrend_treated_time_pvalue": 0.29302915810282915,
+    "observed_reduction_pct": 0.0,
+    "observed_ci_low_pct": 0.0,
+    "observed_ci_high_pct": 0.048896101196879704,
+    "reason": "Local DiD signal was non-protective or too noisy; plan-approved conservative literature-prior fallback used for ranking."
+  },
+  "quality": {
+    "raw_crashes": 220278,
+    "raw_segments": 56338,
+    "raw_cameras": 212,
+    "geocoded_crashes": 217909,
+    "dropped_crashes": 2369,
+    "drop_rate": 0.010754591924749635,
+    "attributed_crashes": 217849,
+    "crash_attribution_rate": 0.9997246557049043,
+    "attributed_cameras": 212
+  },
+  "config": {
+    "data_dir": "data",
+    "output_dir": "outputs",
+    "snap_threshold_m": 50.0,
+    "projected_crs": "EPSG:3435",
+    "source_crs": "EPSG:4326",
+    "min_candidate_weighted_crashes": 6.0,
+    "top_n": 30,
+    "decluster_radius_m": 700.0,
+    "min_post_months_for_effect": 3,
+    "speed_multiplier": 1.5
+  }
+}

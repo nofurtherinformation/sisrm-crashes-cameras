@@ -1,0 +1,50 @@
+[
+  {
+    "test": "snap_threshold",
+    "value": "25m",
+    "attribution_rate": 0.9995869835573565,
+    "weighted_crashes_retained": 118264.2
+  },
+  {
+    "test": "snap_threshold",
+    "value": "50m",
+    "attribution_rate": 0.9997246557049043,
+    "weighted_crashes_retained": 118274.9
+  },
+  {
+    "test": "snap_threshold",
+    "value": "100m",
+    "attribution_rate": 0.9997246557049043,
+    "weighted_crashes_retained": 118274.9
+  },
+  {
+    "test": "speed_cause_multiplier",
+    "value": 1.0,
+    "top10_overlap_with_base": 9
+  },
+  {
+    "test": "speed_cause_multiplier",
+    "value": 1.5,
+    "top10_overlap_with_base": 9
+  },
+  {
+    "test": "speed_cause_multiplier",
+    "value": 2.0,
+    "top10_overlap_with_base": 9
+  },
+  {
+    "test": "candidate_min_weighted_crashes",
+    "value": 4,
+    "top10_overlap_with_base": 9
+  },
+  {
+    "test": "candidate_min_weighted_crashes",
+    "value": 6,
+    "top10_overlap_with_base": 9
+  },
+  {
+    "test": "candidate_min_weighted_crashes",
+    "value": 10,
+    "top10_overlap_with_base": 9
+  }
+]
