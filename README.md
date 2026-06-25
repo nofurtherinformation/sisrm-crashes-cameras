@@ -19,6 +19,20 @@ npm install
 npm run dev
 ```
 
+## GitHub Pages
+
+The repository includes a GitHub Actions workflow at `.github/workflows/pages.yml`. It builds the Vite app and uploads `web/dist` to GitHub Pages.
+
+To test the Pages artifact locally:
+
+```bash
+cd web
+npm ci
+npm run build:pages
+```
+
+`build:pages` copies only the web-required files from `outputs/` into `web/dist/outputs/`, including `segments_map.geojson` but excluding the larger analytical `segments.geojson`.
+
 ## Outputs
 
 - `outputs/recommended_locations.geojson` and `outputs/recommended_locations.csv`: ranked top corridors with expected prevented injury-weighted crashes per year, confidence interval, rationale, coverage gap, severity mix, and legal siting flag.

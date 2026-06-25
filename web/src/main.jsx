@@ -10,6 +10,7 @@ import scrollama from "scrollama";
 const fmt = d3.format(".1f");
 const pct = d3.format(".0%");
 const comma = d3.format(",");
+const outputUrl = (fileName) => `${import.meta.env.BASE_URL}outputs/${fileName}`;
 
 const BASE_STYLE = {
   version: 8,
@@ -82,12 +83,12 @@ function App() {
 
   useEffect(() => {
     Promise.all([
-      fetch("/outputs/recommended_locations.geojson").then(assertJson),
-      fetch("/outputs/segments_map.geojson").then(assertJson),
-      fetch("/outputs/cameras.geojson").then(assertJson),
-      fetch("/outputs/effect_estimates.json").then(assertJson),
-      fetch("/outputs/before_after_series.json").then(assertJson),
-      fetch("/outputs/sensitivity_grid.json").then(assertJson),
+      fetch(outputUrl("recommended_locations.geojson")).then(assertJson),
+      fetch(outputUrl("segments_map.geojson")).then(assertJson),
+      fetch(outputUrl("cameras.geojson")).then(assertJson),
+      fetch(outputUrl("effect_estimates.json")).then(assertJson),
+      fetch(outputUrl("before_after_series.json")).then(assertJson),
+      fetch(outputUrl("sensitivity_grid.json")).then(assertJson),
     ])
       .then(([recommended, segments, cameras, effect, series, sensitivity]) => {
         setData({ recommended, segments, cameras, effect, series, sensitivity });
